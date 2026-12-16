@@ -1,4 +1,4 @@
-// Generated from /Users/belt/devel/sireum/hamr-sysml-parser/src/org/sireum/hamr/sysml/parser/KerMLv2.g4 by ANTLR 4.13.2
+// Generated from /Users/belt/temp/hamr-sysml-parser/src/org/sireum/hamr/sysml/parser/KerMLv2.g4 by ANTLR 4.13.2
 package org.sireum.hamr.sysml.parser;
 import org.antlr.v4.runtime.tree.ParseTreeListener;
 
@@ -2064,15 +2064,29 @@ public interface KerMLv2Listener extends ParseTreeListener {
 	 */
 	void exitRuleFeatureConjugationPart(KerMLv2Parser.RuleFeatureConjugationPartContext ctx);
 	/**
-	 * Enter a parse tree produced by {@link KerMLv2Parser#ruleFeatureConjugation}.
+	 * Enter a parse tree produced by the {@code ruleFeatureConjugation1}
+	 * labeled alternative in {@link KerMLv2Parser#ruleFeatureConjugation}.
 	 * @param ctx the parse tree
 	 */
-	void enterRuleFeatureConjugation(KerMLv2Parser.RuleFeatureConjugationContext ctx);
+	void enterRuleFeatureConjugation1(KerMLv2Parser.RuleFeatureConjugation1Context ctx);
 	/**
-	 * Exit a parse tree produced by {@link KerMLv2Parser#ruleFeatureConjugation}.
+	 * Exit a parse tree produced by the {@code ruleFeatureConjugation1}
+	 * labeled alternative in {@link KerMLv2Parser#ruleFeatureConjugation}.
 	 * @param ctx the parse tree
 	 */
-	void exitRuleFeatureConjugation(KerMLv2Parser.RuleFeatureConjugationContext ctx);
+	void exitRuleFeatureConjugation1(KerMLv2Parser.RuleFeatureConjugation1Context ctx);
+	/**
+	 * Enter a parse tree produced by the {@code ruleFeatureConjugation2}
+	 * labeled alternative in {@link KerMLv2Parser#ruleFeatureConjugation}.
+	 * @param ctx the parse tree
+	 */
+	void enterRuleFeatureConjugation2(KerMLv2Parser.RuleFeatureConjugation2Context ctx);
+	/**
+	 * Exit a parse tree produced by the {@code ruleFeatureConjugation2}
+	 * labeled alternative in {@link KerMLv2Parser#ruleFeatureConjugation}.
+	 * @param ctx the parse tree
+	 */
+	void exitRuleFeatureConjugation2(KerMLv2Parser.RuleFeatureConjugation2Context ctx);
 	/**
 	 * Enter a parse tree produced by {@link KerMLv2Parser#ruleValuePart}.
 	 * @param ctx the parse tree

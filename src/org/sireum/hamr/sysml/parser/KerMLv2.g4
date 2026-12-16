@@ -1,4 +1,4 @@
-// Auto-generated from https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Pilot-Implementation/2026-04/org.omg.kerml.xtext/src-gen/org/omg/kerml/xtext/parser/antlr/internal/InternalKerML.g
+// Auto-generated from https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Pilot-Implementation/2026-10/org.omg.kerml.xtext/src-gen/org/omg/kerml/xtext/parser/antlr/internal/InternalKerML.g
 grammar KerMLv2;
 
 @parser::members {
@@ -438,7 +438,9 @@ ruleOwnedRedefinition:
 
 ruleFeatureConjugationPart: ('~' | 'conjugates') ruleFeatureConjugation;
 
-ruleFeatureConjugation: ruleQualifiedName;
+ruleFeatureConjugation:
+  ruleQualifiedName #ruleFeatureConjugation1
+  | ruleOwnedFeatureChain #ruleFeatureConjugation2;
 
 ruleValuePart: ruleFeatureValue;
 
@@ -576,7 +578,7 @@ rulePrefixMetadataFeature: ruleMetadataTyping;
 
 ruleMetadataFeature: rulePrefixMetadataMember* ('@' | 'metadata') ruleMetadataFeatureDeclaration ('about' ruleAnnotation (',' ruleAnnotation)*)? ruleMetadataBody;
 
-ruleMetadataFeatureDeclaration: (ruleIdentification (':' | 'typed' 'by'))? ruleMetadataTyping;
+ruleMetadataFeatureDeclaration: (ruleIdentification? (':' | 'typed' 'by'))? ruleMetadataTyping;
 
 ruleMetadataTyping: ruleQualifiedName;
 

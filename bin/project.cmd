@@ -42,7 +42,7 @@ val project = Project.empty + Module(
     url = "https://github.com/sireum/hamr-sysml-parser",
     licenses = ISZ(
       PublishInfo.License(
-        name = "LGPL3",
+        name = "EPL2",
         url = "https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/LICENSE",
         distribution = "repo"
       )

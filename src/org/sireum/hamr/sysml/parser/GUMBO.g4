@@ -1,4 +1,4 @@
-// Auto-generated from /Users/belt/devel/sireum/hamr-sysml-parser/src/org/sireum/hamr/sysml/parser/Internal_Gumbo_mod.g
+// Auto-generated from /Users/belt/temp/hamr-sysml-parser/src/org/sireum/hamr/sysml/parser/Internal_Gumbo_mod.g
 grammar GUMBO;
 
 @parser::members {

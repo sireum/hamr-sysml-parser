@@ -2,7 +2,7 @@
 // with modifications made to rules 'ruleTextualRepresentation' and 'RULE_REGULAR_COMMENT'
 //
 // Original grammars obtained from:
-//   https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Pilot-Implementation/2026-04/org.omg.sysml.xtext/src-gen/org/omg/sysml/xtext/parser/antlr/internal/InternalSysML.g
+//   https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Pilot-Implementation/2026-10/org.omg.sysml.xtext/src-gen/org/omg/sysml/xtext/parser/antlr/internal/InternalSysML.g
 //   https://raw.githubusercontent.com/sireum/aadl-gumbo/4.20260903.fffceb9/org.sireum.aadl.gumbo/src-gen/org/sireum/aadl/gumbo/parser/antlr/internal/InternalGumbo.g
 
 grammar SysMLv2;
@@ -194,7 +194,7 @@ ruleAnnotation: ruleQualifiedName;
 
 ruleOwnedAnnotation: ruleAnnotatingElement;
 
-ruleAnnotatingMember: ruleAnnotatingElement;
+ruleAnnotatingMember: ruleMemberPrefix ruleAnnotatingElement;
 
 ruleAnnotatingElement:
   ruleComment #ruleAnnotatingElement1
@@ -755,7 +755,7 @@ ruleInterfaceUsageKeyword: ruleInterfaceKeyword;
 ruleInterfaceUsage: ruleOccurrenceUsagePrefix ruleInterfaceUsageKeyword ruleInterfaceUsageDeclaration ruleInterfaceBody;
 
 ruleInterfaceUsageDeclaration:
-  ruleUsageDeclaration? (ruleConnectorKeyword ruleInterfacePart)? #ruleInterfaceUsageDeclaration1
+  ruleUsageDeclaration? ruleValuePart? (ruleConnectorKeyword ruleInterfacePart)? #ruleInterfaceUsageDeclaration1
   | ruleInterfacePart #ruleInterfaceUsageDeclaration2;
 
 ruleInterfacePart:
@@ -871,7 +871,7 @@ ruleActionNodeMember: ruleMemberPrefix ruleActionNode;
 
 ruleTargetSuccessionMember: ruleMemberPrefix ruleActionTargetSuccession;
 
-ruleGuardedSuccessionMember: ruleGuardedSuccession;
+ruleGuardedSuccessionMember: ruleMemberPrefix ruleGuardedSuccession;
 
 ruleActionUsageKeyword: ruleActionKeyword;
 
@@ -1166,14 +1166,14 @@ ruleSubjectUsage: 'subject' ruleUsageExtensionKeyword* ruleUsage;
 ruleRequirementConstraintMember: ruleMemberPrefix ruleRequirementConstraintKind ruleRequirementConstraintUsage;
 
 ruleRequirementConstraintUsage:
-  ruleOwnedReferenceSubsetting ruleFeatureSpecialization* ruleCalculationBody #ruleRequirementConstraintUsage1
+  ruleOwnedReferenceSubsetting ruleFeatureSpecializationPart? ruleCalculationBody #ruleRequirementConstraintUsage1
   | (ruleUsageExtensionKeyword* ruleConstraintUsageKeyword | ruleUsageExtensionKeyword+) ruleConstraintUsageDeclaration ruleCalculationBody #ruleRequirementConstraintUsage2;
 
 ruleFramedConcernMember: ruleMemberPrefix ruleFramedConcernKind ruleFramedConcernUsage;
 
 ruleFramedConcernUsage:
-  ruleOwnedReferenceSubsetting ruleFeatureSpecialization* ruleRequirementBody #ruleFramedConcernUsage1
-  | (ruleUsageExtensionKeyword* ruleConcernUsageKeyword | ruleUsageExtensionKeyword+) ruleConstraintUsageDeclaration ruleCalculationBody #ruleFramedConcernUsage2;
+  ruleOwnedReferenceSubsetting ruleFeatureSpecializationPart? ruleRequirementBody #ruleFramedConcernUsage1
+  | (ruleUsageExtensionKeyword* ruleConcernUsageKeyword | ruleUsageExtensionKeyword+) ruleConstraintUsageDeclaration ruleRequirementBody #ruleFramedConcernUsage2;
 
 ruleActorMember: ruleMemberPrefix ruleActorUsage;
 
@@ -1287,7 +1287,7 @@ ruleViewDefinitionBodyItem:
 ruleViewRenderingMember: ruleMemberPrefix 'render' ruleViewRenderingUsage;
 
 ruleViewRenderingUsage:
-  ruleOwnedReferenceSubsetting ruleFeatureSpecialization* ruleUsageBody #ruleViewRenderingUsage1
+  ruleOwnedReferenceSubsetting ruleFeatureSpecializationPart? ruleUsageBody #ruleViewRenderingUsage1
   | (ruleUsageExtensionKeyword* 'rendering' | ruleUsageExtensionKeyword+) ruleUsage #ruleViewRenderingUsage2;
 
 ruleViewUsageKeyword: ruleViewKeyword;

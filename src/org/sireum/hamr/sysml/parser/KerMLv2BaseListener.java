@@ -1,4 +1,4 @@
-// Generated from /Users/belt/devel/sireum/hamr-sysml-parser/src/org/sireum/hamr/sysml/parser/KerMLv2.g4 by ANTLR 4.13.2
+// Generated from /Users/belt/temp/hamr-sysml-parser/src/org/sireum/hamr/sysml/parser/KerMLv2.g4 by ANTLR 4.13.2
 package org.sireum.hamr.sysml.parser;
 
 import org.antlr.v4.runtime.ParserRuleContext;
@@ -2225,13 +2225,25 @@ public class KerMLv2BaseListener implements KerMLv2Listener {
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void enterRuleFeatureConjugation(KerMLv2Parser.RuleFeatureConjugationContext ctx) { }
+	@Override public void enterRuleFeatureConjugation1(KerMLv2Parser.RuleFeatureConjugation1Context ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void exitRuleFeatureConjugation(KerMLv2Parser.RuleFeatureConjugationContext ctx) { }
+	@Override public void exitRuleFeatureConjugation1(KerMLv2Parser.RuleFeatureConjugation1Context ctx) { }
+	/**
+	 * {@inheritDoc}
+	 *
+	 * <p>The default implementation does nothing.</p>
+	 */
+	@Override public void enterRuleFeatureConjugation2(KerMLv2Parser.RuleFeatureConjugation2Context ctx) { }
+	/**
+	 * {@inheritDoc}
+	 *
+	 * <p>The default implementation does nothing.</p>
+	 */
+	@Override public void exitRuleFeatureConjugation2(KerMLv2Parser.RuleFeatureConjugation2Context ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *

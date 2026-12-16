@@ -27,7 +27,7 @@ val cleanup: B = T
 
 val keywords: ISZ[String] = ISZ("\"GUMBO\"", "@strictpure", "@pure", "@spec")
 
-val sysmlVersion: String = "2026-04" // https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/tags
+val sysmlVersion: String = "2026-10" // https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/tags
 val gumboVersion: String = "4.20260903.fffceb9" // https://github.com/sireum/aadl-gumbo/tags
 
 val antlr4Version: String =
